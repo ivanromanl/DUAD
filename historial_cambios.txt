@@ -1,0 +1,22 @@
+Historial de cambios de DUAD
+
+8d9e12b - Add previous exercises from IT Essentials, Programming Logic and Basic Python
+
+¿Qué cambió?
+Agregué 80 archivos de ejercicios y materiales de apoyo. Los organicé por
+tema en las carpetas IT_Essentials, Programming_logic y Basic_Python.
+
+¿Por qué hice este cambio?
+Quería reunir mis entregas anteriores en un solo repositorio para que el
+profesor pudiera revisar cada módulo y yo pudiera consultar mis ejercicios
+durante el resto del programa.
+
+84258d6 - Initial commit
+
+¿Qué cambió?
+Creé el archivo README.md con el nombre del repositorio y una breve
+descripción de los ejercicios y proyectos del programa DUAD de Lyfter.
+
+¿Por qué hice este cambio?
+Quería que cualquier persona que abriera el repositorio supiera desde el
+principio a qué programa pertenece y qué tipo de trabajos encontraría allí.
